@@ -1,0 +1,6 @@
+cwv type: array len 4
+0 ["name","files","plugins","languageOptions","settings","rules"]
+1 ["name","files","plugins","languageOptions"]
+2 ["ignores"]
+3 ["name","plugins","rules"]
+ts type: array len 5

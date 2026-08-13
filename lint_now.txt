@@ -1,0 +1,7 @@
+﻿bun : $ eslint .
+At line:2 char:1
++ bun run lint 2>&1 | Out-File -Encoding utf8 lint_now.txt; (Get-Conten ...
++ ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ($ eslint .:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
